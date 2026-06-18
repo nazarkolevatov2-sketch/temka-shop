@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* плавна поява сторінки */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* картки як Apple */
+.apple-card {
+  transition: all 0.3s ease;
+  animation: fadeUp 0.6s ease both;
+}
+
+.apple-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* кнопка як Apple */
+.apple-btn {
+  transition: all 0.25s ease;
+}
+
+.apple-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* плавний fade для секцій */
+.fade-in {
+  animation: fadeUp 0.8s ease both;
+}
+
+/* glass ефект (як Apple Vision) */
+.glass {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(10px);
+}
